@@ -1,0 +1,14 @@
+version: '3'
+services:
+  api:
+    build: ./api
+    volumes:
+      - ../../models:/models
+    ports:
+      - "8000:8000"
+  app:
+    build: ./app
+    depends_on:
+      - api
+    ports:
+      - "8501:8501"
