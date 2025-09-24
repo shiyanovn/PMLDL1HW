@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-st.title('Онлайн-классификатор опухолей')
+st.title('Online Tumor Classifier')
 features = []
 for i in range(30):
     features.append(st.number_input(f'Feature {i+1}', 0.0))
